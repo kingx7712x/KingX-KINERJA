@@ -31,4 +31,3 @@ jobs:
         with:
           name: KingX-KINERJA-APK
           path: project/app/build/outputs/apk/debug/app-debug.apk
-          
